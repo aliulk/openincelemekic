@@ -1,0 +1,42 @@
+2025-12-16 20:51:32,711 INFO Start loop symbols=['EURUSDm', 'XAUUSDm', 'GBPUSDm', 'BTCUSDm', 'ETHUSDm', 'USDJPYm', 'XAGUSDm'] tfs=[5, 16385, 16408]
+2025-12-16 20:51:32,711 INFO Init MT5 path=C:\Program Files\MetaTrader 5 EXNESS\terminal64.exe
+2025-12-16 20:51:32,712 INFO MT5 version=(500, 5430, '14 Nov 2025')
+2025-12-16 20:51:32,713 INFO Terminal path=C:\Program Files\MetaTrader 5 EXNESS build=5430 company=Exness Technologies Ltd
+2025-12-16 20:51:32,713 INFO Terminal trade_allowed=True connected=True
+2025-12-16 20:51:32,713 INFO Account login=248369487 server=Exness-MT5Trial trade_allowed=True balance=8841.07 equity=8775.56
+2025-12-16 20:51:32,713 INFO Check symbol EURUSDm: info_none=False
+2025-12-16 20:51:32,713 INFO symbol_select(EURUSDm) ok=True
+2025-12-16 20:51:32,714 INFO After select EURUSDm: info_none=False visible=True
+2025-12-16 20:51:32,714 INFO copy_rates EURUSDm M5 ok=True len=10
+2025-12-16 20:51:32,715 INFO Check symbol XAUUSDm: info_none=False
+2025-12-16 20:51:32,715 INFO symbol_select(XAUUSDm) ok=True
+2025-12-16 20:51:32,715 INFO After select XAUUSDm: info_none=False visible=True
+2025-12-16 20:51:32,716 INFO copy_rates XAUUSDm M5 ok=True len=10
+2025-12-16 20:51:32,716 INFO Check symbol GBPUSDm: info_none=False
+2025-12-16 20:51:32,716 INFO symbol_select(GBPUSDm) ok=True
+2025-12-16 20:51:32,716 INFO After select GBPUSDm: info_none=False visible=True
+2025-12-16 20:51:32,716 INFO copy_rates GBPUSDm M5 ok=True len=10
+2025-12-16 20:51:32,716 INFO Check symbol BTCUSDm: info_none=False
+2025-12-16 20:51:32,716 INFO symbol_select(BTCUSDm) ok=True
+2025-12-16 20:51:32,717 INFO After select BTCUSDm: info_none=False visible=True
+2025-12-16 20:51:32,717 INFO copy_rates BTCUSDm M5 ok=True len=10
+2025-12-16 20:51:32,717 INFO Check symbol ETHUSDm: info_none=False
+2025-12-16 20:51:32,717 INFO symbol_select(ETHUSDm) ok=True
+2025-12-16 20:51:32,718 INFO After select ETHUSDm: info_none=False visible=True
+2025-12-16 20:51:32,718 INFO copy_rates ETHUSDm M5 ok=True len=10
+2025-12-16 20:51:32,718 INFO Check symbol USDJPYm: info_none=False
+2025-12-16 20:51:32,718 INFO symbol_select(USDJPYm) ok=True
+2025-12-16 20:51:32,718 INFO After select USDJPYm: info_none=False visible=True
+2025-12-16 20:51:32,719 INFO copy_rates USDJPYm M5 ok=True len=10
+2025-12-16 20:51:32,719 INFO Check symbol XAGUSDm: info_none=False
+2025-12-16 20:51:32,719 INFO symbol_select(XAGUSDm) ok=True
+2025-12-16 20:51:32,719 INFO After select XAGUSDm: info_none=False visible=True
+2025-12-16 20:51:32,719 INFO copy_rates XAGUSDm M5 ok=True len=10
+2025-12-16 20:51:32,790 INFO Publish sell GBPUSDm tf=16408 entry=1.34249 sl=1.335173965076571 tp=1.3278579301531421 file=C:\Users\Pc User\AppData\Roaming\MetaQuotes\Terminal\Common\Files\cf_signals.csv
+2025-12-16 20:51:32,791 WARNING Publish alt failed: [WinError 5] Erişim engellendi: 'C:\\Program Files\\MetaTrader 5 EXNESS\\MQL5'
+2025-12-16 20:51:32,792 INFO Order SELL GBPUSDm price=1.34249 sl=1.335173965076571 tp=1.3278579301531421 retcode=10016
+2025-12-16 20:51:32,792 INFO Signal SELL GBPUSDm tf=16408 entry=1.34249 sl=1.335173965076571 tp=1.3278579301531421
+2025-12-16 20:51:32,874 INFO Sleep 5s
+2025-12-16 20:51:37,969 INFO Sleep 5s
+2025-12-16 20:51:43,064 INFO Sleep 5s
+2025-12-16 20:51:44,493 INFO Shutdown MT5

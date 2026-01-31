@@ -1,0 +1,36 @@
+
+MT5 OPTIMİZASYON VE HIZLANDIRMA REHBERİ
+=======================================
+
+Sorun: Mumların gecikmesi (Lag) ve sistemde şişme (Bloat).
+Çözüm: Aşağıdaki adımları uyguladık ve yapmanız gerekenleri aşağıda listeledik.
+
+UYGULANAN İŞLEMLER:
+-------------------
+1. LOG TEMİZLİĞİ: 450MB+ boyutundaki log dosyaları temizlendi.
+2. MT5 ÖNBELLEK TEMİZLİĞİ: 'optimize_terminal.py' betiği ile bozuk/şişmiş grafik önbellekleri (.hc dosyaları) silindi.
+3. KOD OPTIMİZASYONU: 'order_flow_manager.py' içindeki gereksiz loglama (her saniye veri yazma) engellendi.
+
+SİZİN YAPMANIZ GEREKEN KRİTİK AYAR (TEK SEFERLİK):
+--------------------------------------------------
+MT5 Terminalinde "Grafikteki Maksimum Çubuk" (Max bars in chart) sayısı çok yüksekse terminal şişer ve donar. Bunu düşürmelisiniz.
+
+1. MT5 Terminali'ni açın.
+2. Araçlar (Tools) -> Seçenekler (Options) menüsüne gidin (veya Ctrl+O).
+3. Grafikler (Charts) sekmesine tıklayın.
+4. "Grafikteki maksimum çubuk" (Max bars in chart) ayarını bulun.
+5. Bu değeri "Unlimited" (Sınırsız) ise değiştirin. 
+   Tavsiye edilen değer: 5000 veya 10000.
+   (Bot çalışmak için grafik geçmişine ihtiyaç duymaz, kendi verisini API ile çeker. Bu ayar sadece ekrandaki mumlar içindir.)
+6. "Tamam" diyerek kaydedin ve MT5'i yeniden başlatın.
+
+BAKIM SCRIPTİ:
+--------------
+Eğer tekrar yavaşlama hissederseniz, projeye eklediğim şu scripti çalıştırın:
+Terminalde:
+`python scripts/optimize_terminal.py`
+
+Bu script:
+1. MT5'i kapatır.
+2. Önbellekleri siler.
+3. Logları temizler.

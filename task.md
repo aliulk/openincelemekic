@@ -1,0 +1,34 @@
+# Görev Listesi
+
+- [x] Geçmiş Strateji Performans Analizi <!-- id: 0 -->
+- [x] Bulgulara göre Konsey Ağırlıklarını Optimize Et <!-- id: 5 -->
+- [x] İşlem Açıklamalarına Strateji İmzası Ekle <!-- id: 7 -->
+- [x] **Strateji Rehabilitasyon Programı (Gelişmiş V2 Sürümleri)** <!-- id: 10 -->
+    - [x] **Binance V2 (Hacim & Order Flow)** <!-- id: 11 -->
+        - [x] `binance_signal_advanced.py` oluştur (CVD, VWAP, Dengesizlik) <!-- id: 12 -->
+        - [x] Bağımsız (Challenger) olarak `main.py`'ye entegre et <!-- id: 13 -->
+        - [x] Canlı işlem ile doğrula (İmza: `AG-ADV [BN-V2]`) <!-- id: 14 -->
+    - [x] **AI V2 (Derin Bağlam)** <!-- id: 15 -->
+        - [x] Haber Duygusunu (Sentiment) doğrudan AI puanlamasına entegre et <!-- id: 16 -->
+        - [x] Çoklu-Zaman Dilimi (MTF) trend onayını ekle <!-- id: 17 -->
+    - [x] **Social V2 (Anlatı Avcısı)** <!-- id: 18 -->
+        - [x] Spam/Bot sinyallerini filtrele <!-- id: 19 -->
+        - [x] "Viral Hız" (Viral Velocity) metriğini ekle <!-- id: 20 -->
+    - [x] **News V2 (Etki Keskin Nişancısı)** <!-- id: 21 -->
+        - [x] "Sapma" (Deviation) hesaplamasını iyileştir <!-- id: 22 -->
+    - [x] **Chaos V2 (Volatilite Sörfçüsü)** <!-- id: 23 -->
+        - [x] ATR tabanlı dinamik eşikler ekle <!-- id: 24 -->
+    - [x] **Quantum V2 (Adaptif Fizik)** <!-- id: 25 -->
+        - [x] **Adaptif Kalman:** Volatiliteye göre Dinamik Gürültü (Q/R) <!-- id: 26 -->
+        - [x] **Dolanıklık (Entanglement):** BTC/Lider korelasyonunu kontrol et <!-- id: 27 -->
+        - [x] **Dalga Çökmesi:** Zayıf sinyaller için Order Flow onayı kullan <!-- id: 28 -->
+    - [x] **Whale V2 (Kurumsal Avcı)** <!-- id: 29 -->
+        - [x] **Likidite Avı (Liquidity Grab):** Swing High/Low temizliği sonrası dönüş <!-- id: 30 -->
+        - [x] **Akıllı Para Tuzağı (Smart Money Trap):** Perakendecinin tersine işlem <!-- id: 31 -->
+    - [x] **Order Flow V2 (Market Yapıcı Tuzağı)** <!-- id: 32 -->
+        - [x] **Spoofing Tespiti:** Büyük emirlerin aniden silinmesi <!-- id: 33 -->
+        - [x] **Stop Hunt:** Hızlı fitil hareketleri ve hacim patlaması <!-- id: 34 -->
+    - [x] **V2 Strateji Raporlama Sistemi** <!-- id: 35 -->
+        - [x] **Raporlama Modülü Güncellemesi:** V2 etiketlerini tanı (AG-ADV, AG-AI-V2 vb.) <!-- id: 36 -->
+        - [x] **Savaş Kartları (Battle Cards):** Her strateji için detaylı MD raporu oluştur <!-- id: 37 -->
+        - [x] **Otomatik Programlama:** Belirli aralıklarla (4 saat) rapor üret ve bildiri yap <!-- id: 38 -->
